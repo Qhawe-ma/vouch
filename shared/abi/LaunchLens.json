@@ -1,0 +1,351 @@
+[
+ {
+  "type": "constructor",
+  "inputs": [
+   {
+    "name": "_factory",
+    "type": "address",
+    "internalType": "contract LaunchFactory"
+   }
+  ],
+  "stateMutability": "nonpayable"
+ },
+ {
+  "type": "function",
+  "name": "buyFee",
+  "inputs": [
+   {
+    "name": "grossHypeIn",
+    "type": "uint256",
+    "internalType": "uint256"
+   }
+  ],
+  "outputs": [
+   {
+    "name": "",
+    "type": "uint256",
+    "internalType": "uint256"
+   }
+  ],
+  "stateMutability": "view"
+ },
+ {
+  "type": "function",
+  "name": "factory",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "",
+    "type": "address",
+    "internalType": "contract LaunchFactory"
+   }
+  ],
+  "stateMutability": "view"
+ },
+ {
+  "type": "function",
+  "name": "getTokenInfo",
+  "inputs": [
+   {
+    "name": "token",
+    "type": "address",
+    "internalType": "address"
+   }
+  ],
+  "outputs": [
+   {
+    "name": "info",
+    "type": "tuple",
+    "internalType": "struct LaunchLens.TokenInfo",
+    "components": [
+     {
+      "name": "token",
+      "type": "address",
+      "internalType": "address"
+     },
+     {
+      "name": "poolId",
+      "type": "bytes32",
+      "internalType": "PoolId"
+     },
+     {
+      "name": "creator",
+      "type": "address",
+      "internalType": "address"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "internalType": "string"
+     },
+     {
+      "name": "symbol",
+      "type": "string",
+      "internalType": "string"
+     },
+     {
+      "name": "uri",
+      "type": "string",
+      "internalType": "string"
+     },
+     {
+      "name": "totalSupply",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "sqrtPriceX96",
+      "type": "uint160",
+      "internalType": "uint160"
+     },
+     {
+      "name": "tick",
+      "type": "int24",
+      "internalType": "int24"
+     },
+     {
+      "name": "openingTick",
+      "type": "int24",
+      "internalType": "int24"
+     },
+     {
+      "name": "graduationTick",
+      "type": "int24",
+      "internalType": "int24"
+     },
+     {
+      "name": "activeLiquidity",
+      "type": "uint128",
+      "internalType": "uint128"
+     },
+     {
+      "name": "priceHypePerToken",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "marketCapHype",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "seedHype",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "seedTokens",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "seedHypeAtGraduation",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "graduationProgressBps",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "graduated",
+      "type": "bool",
+      "internalType": "bool"
+     },
+     {
+      "name": "noJeet",
+      "type": "bool",
+      "internalType": "bool"
+     },
+     {
+      "name": "poolCreatedAt",
+      "type": "uint64",
+      "internalType": "uint64"
+     },
+     {
+      "name": "coinFeeBps",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "lockedInVault",
+      "type": "uint256",
+      "internalType": "uint256"
+     }
+    ]
+   }
+  ],
+  "stateMutability": "view"
+ },
+ {
+  "type": "function",
+  "name": "getWalletLocks",
+  "inputs": [
+   {
+    "name": "token",
+    "type": "address",
+    "internalType": "address"
+   },
+   {
+    "name": "wallet",
+    "type": "address",
+    "internalType": "address"
+   }
+  ],
+  "outputs": [
+   {
+    "name": "w",
+    "type": "tuple",
+    "internalType": "struct LaunchLens.WalletLocks",
+    "components": [
+     {
+      "name": "active",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "claimableNow",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "nextUnlockAt",
+      "type": "uint64",
+      "internalType": "uint64"
+     },
+     {
+      "name": "lastUnlockAt",
+      "type": "uint64",
+      "internalType": "uint64"
+     },
+     {
+      "name": "activeSlices",
+      "type": "uint256",
+      "internalType": "uint256"
+     }
+    ]
+   }
+  ],
+  "stateMutability": "view"
+ },
+ {
+  "type": "function",
+  "name": "globals",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "g",
+    "type": "tuple",
+    "internalType": "struct LaunchLens.Globals",
+    "components": [
+     {
+      "name": "treasury",
+      "type": "address",
+      "internalType": "address"
+     },
+     {
+      "name": "swapFeePips",
+      "type": "uint24",
+      "internalType": "uint24"
+     },
+     {
+      "name": "pendingTreasury",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "launchFee",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "maxLaunchFee",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "launchesPaused",
+      "type": "bool",
+      "internalType": "bool"
+     },
+     {
+      "name": "launchCount",
+      "type": "uint256",
+      "internalType": "uint256"
+     },
+     {
+      "name": "openingTick",
+      "type": "int24",
+      "internalType": "int24"
+     }
+    ]
+   }
+  ],
+  "stateMutability": "view"
+ },
+ {
+  "type": "function",
+  "name": "hook",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "",
+    "type": "address",
+    "internalType": "contract LaunchHook"
+   }
+  ],
+  "stateMutability": "view"
+ },
+ {
+  "type": "function",
+  "name": "hypePerToken",
+  "inputs": [
+   {
+    "name": "sqrtPriceX96",
+    "type": "uint160",
+    "internalType": "uint160"
+   }
+  ],
+  "outputs": [
+   {
+    "name": "",
+    "type": "uint256",
+    "internalType": "uint256"
+   }
+  ],
+  "stateMutability": "pure"
+ },
+ {
+  "type": "function",
+  "name": "poolManager",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "",
+    "type": "address",
+    "internalType": "contract IPoolManager"
+   }
+  ],
+  "stateMutability": "view"
+ },
+ {
+  "type": "function",
+  "name": "sellFee",
+  "inputs": [
+   {
+    "name": "grossHypeOut",
+    "type": "uint256",
+    "internalType": "uint256"
+   }
+  ],
+  "outputs": [
+   {
+    "name": "",
+    "type": "uint256",
+    "internalType": "uint256"
+   }
+  ],
+  "stateMutability": "view"
+ }
+]
